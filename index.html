@@ -6,10 +6,10 @@
 <title>Последний рабочий день — Невск, 31.12.2026</title>
 <!--
   ФОНОВЫЕ КАРТИНКИ ЭКРАНОВ (рядом с index.html):
-    assets/ui/disclaimer.png
-    assets/ui/intro-nevsk.png
-    assets/ui/intro-sidorov.png
-    assets/ui/intro-gosrasstrel.png
+    assets/ui/disclaimer.jpg
+    assets/ui/intro-nevsk.jpg
+    assets/ui/intro-sidorov.jpg
+    assets/ui/intro-gosrasstrel.jpg
   ПОРТРЕТЫ ПЕРСОНАЖЕЙ 200×200 (рядом с index.html):
     assets/portraits/alexey.png   zina.png    pyotr.png   seryoga.png
     assets/portraits/katya.png    garry.png   nina.png    ded.png
@@ -18,7 +18,7 @@
     assets/portraits/queue.png    stop.png    stop1.png   stop2.png
     assets/portraits/q1.png       q2.png      bg1.png     bg2.png
   ФОНЫ ЛОКАЦИЙ:
-    assets/backgrounds/mfc.png shop.png pod.png adm.png stop.png yard.png
+    assets/backgrounds/mfc.jpg shop.jpg pod.jpg adm.jpg stop.jpg yard.jpg
   ПРАВКИ ИЗ РЕДАКТОРА:
     lrd-override.js (подключается в самом низу body)
 -->
@@ -2349,7 +2349,7 @@ function continueGame(){
   toast('Игра загружена. '+fmtT(S.time)+', '+LOCS[S.loc].n,'ok');
 }
 function openHelp(){
-  openModal('<div class="helpsec"><h4>Цель</h4><p>Прожить один безумный рабочий день в МФЦ: принимать посетителей, проверять документы, расследовать слух о «Госрасстреле» и сдать отчёт к 17:00. Вечером — финальный выбор у ёлки. Семь концовок.</p></div><div class="helpsec"><h4>Управление</h4><ul><li><span class="kbd">ЛКМ</span> — осмотр и взаимодействие.</li><li><span class="kbd">1–4</span> — выбор реплики в диалоге.</li><li><span class="kbd">Esc</span> — закрыть обычные окна.</li><li>Инвентарь → «Использовать» → клик по объекту.</li><li>Кнопка «🗺 Карта» в верхней панели — переходы между локациями.</li><li>Терминал в МФЦ — следующий посетитель.</li></ul></div><div class="helpsec"><h4>Графика</h4><p>Фоны локаций: assets/backgrounds/. Фоны экранов: assets/ui/ (disclaimer.png, intro-nevsk.png, intro-sidorov.png, intro-gosrasstrel.png). Портреты говорящих 200×200: assets/portraits/ (alexey.png, zina.png, boss.png и т.д.). Пока файлов нет — рисуются градиенты и векторные портреты, игра полностью проходима. Редактор editor.html экспортирует lrd-override.js.</p></div><div class="helpsec"><h4>Расследование (без тупиков)</h4><p>5 улик: фото ТВ (магазин), пересказ начальника, скриншот (Лена / бабушки / домовой чат), аудио (дед / Мельников), бумага (архив: ключ Зинаиды / Мельникова / секретарь за конфеты / уговоры замка). 3+ улик → сопоставить досье. 5 улик + рабочий принтер → акт ГР-404.</p></div><div class="helpsec"><h4>Концовки</h4><p>План + отчёт вовремя + рейтинг 70 → Новый начальник. План + отчёт → Победа бюрократии. План без отчёта → Вечная очередь. Люди + репутация 65 → Народный избранник. Домой → Ничего не произошло. Уволиться → Увольнение. Акт ГР-404 → Ошибка 404.</p></div>',{title:'Справка',wide:true});
+  openModal('<div class="helpsec"><h4>Цель</h4><p>Прожить один безумный рабочий день в МФЦ: принимать посетителей, проверять документы, расследовать слух о «Госрасстреле» и сдать отчёт к 17:00. Вечером — финальный выбор у ёлки. Семь концовок.</p></div><div class="helpsec"><h4>Управление</h4><ul><li><span class="kbd">ЛКМ</span> — осмотр и взаимодействие.</li><li><span class="kbd">1–4</span> — выбор реплики в диалоге.</li><li><span class="kbd">Esc</span> — закрыть обычные окна.</li><li>Инвентарь → «Использовать» → клик по объекту.</li><li>Кнопка «🗺 Карта» в верхней панели — переходы между локациями.</li><li>Терминал в МФЦ — следующий посетитель.</li></ul></div><div class="helpsec"><h4>Графика</h4><p>Фоны локаций: assets/backgrounds/. Фоны экранов: assets/ui/ (disclaimer.jpg, intro-nevsk.jpg, intro-sidorov.jpg, intro-gosrasstrel.jpg). Портреты говорящих 200×200: assets/portraits/ (alexey.png, zina.png, boss.png и т.д.). Пока файлов нет — рисуются градиенты и векторные портреты, игра полностью проходима. Редактор editor.html экспортирует lrd-override.js.</p></div><div class="helpsec"><h4>Расследование (без тупиков)</h4><p>5 улик: фото ТВ (магазин), пересказ начальника, скриншот (Лена / бабушки / домовой чат), аудио (дед / Мельников), бумага (архив: ключ Зинаиды / Мельникова / секретарь за конфеты / уговоры замка). 3+ улик → сопоставить досье. 5 улик + рабочий принтер → акт ГР-404.</p></div><div class="helpsec"><h4>Концовки</h4><p>План + отчёт вовремя + рейтинг 70 → Новый начальник. План + отчёт → Победа бюрократии. План без отчёта → Вечная очередь. Люди + репутация 65 → Народный избранник. Домой → Ничего не произошло. Уволиться → Увольнение. Акт ГР-404 → Ошибка 404.</p></div>',{title:'Справка',wide:true});
 }
 function openSettings(){
   openModal('<div class="setrow"><label>Звук</label><button class="btn small '+(AU.muted?'':'teal')+'" data-act="sound">'+(AU.muted?'Выключен':'Включён')+'</button></div><div class="setrow"><label>Громкость</label><input type="range" min="0" max="100" value="'+Math.round(AU.vol*100)+'" id="volrange"></div><div class="setrow"><label>Подсказки в документах</label><button class="btn small '+(SET.hints?'teal':'')+'" data-act="hints">'+(SET.hints?'Вкл':'Выкл')+'</button></div><div class="setrow"><label>Темп времени</label><button class="btn small" data-act="pace">'+(SET.pace===1?'Обычный ×1':'Быстрый ×1.5')+'</button></div><div class="setrow"><label>Перезапуск дня</label><button class="btn small red" data-act="newgame">Новая игра</button></div>',{title:'Настройки'});
